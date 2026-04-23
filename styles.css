@@ -1,0 +1,14 @@
+/* CSS by Ivan */
+/* Color palette 
+Deep-black: #05080D
+Slate-blue: #65768C
+Steel-blue: #263640
+Burnt-orange: #BF5B04
+Earth: #733917
+
+*/
+
+/* Global (base) MOBILE FIRST */
+body {
+    background-color: #65768C;
+}
